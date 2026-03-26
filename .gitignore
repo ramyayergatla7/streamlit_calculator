@@ -1,0 +1,14 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Streamlit cache and config
+.streamlit/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Virtual environment folders
+venv/
+myenv/
